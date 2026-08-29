@@ -199,10 +199,13 @@ if __name__ == "__main__":
     print("  Scientific Payload - Hybrid Inference Engine")
     print("==================================================")
     try:
-        # Live System Execution Test
+        # Live System Execution Test - Near to Far
         targets = [
-            {"id": "Target 2", "tx": -3000.0, "ty": 4000.0, "tz": 50.0, "wx": -5.0, "wy": 0.0},
-            {"id": "Target 5", "tx": 1500.0, "ty": -1000.0, "tz": 0.0, "wx": 10.0, "wy": 10.0}
+            {"id": "Target Near (2km)", "tx": 1500.0, "ty": 1322.0, "tz": 0.0, "wx": 2.0, "wy": -2.0},
+            {"id": "Target Short-Mid (7km)", "tx": -5000.0, "ty": 4899.0, "tz": 50.0, "wx": -5.0, "wy": 0.0},
+            {"id": "Target Mid (15km)", "tx": 10000.0, "ty": -11180.0, "tz": 100.0, "wx": 10.0, "wy": 5.0},
+            {"id": "Target Far (35km)", "tx": 0.0, "ty": 35000.0, "tz": 200.0, "wx": 0.0, "wy": -10.0},
+            {"id": "Target Extreme (50km)", "tx": -35355.0, "ty": -35355.0, "tz": 500.0, "wx": 15.0, "wy": 15.0}
         ]
         
         for t in targets:
